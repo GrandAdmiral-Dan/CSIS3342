@@ -1,0 +1,17 @@
+From: "Demo Sender" <sender@example.com>
+To: "Demo Recipient" <recipient@example.com>
+Subject: Tracking Pixel Demo (safe)
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+<!--
+This is a harmless demo email. It attempts to load a 1x1 PNG from your local web server.
+Many real mail clients block remote images by default; you may have to allow remote content
+to see the request hit your server.
+-->
+<html>
+  <body>
+    <p>Hello! If your mail client loads remote images, you'll see a hit on your server.</p>
+    <img src="http://127.0.0.1:8000/tracking_pixel.png?msgid=demo123" width="1" height="1" alt="" style="display:none;" />
+  </body>
+</html>
